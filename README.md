@@ -49,23 +49,8 @@ Pomodoro-Timer
 
 ---
 
-## ⚙️ Installation & Setup
 
-1. Clone the repository  
-git clone https://lnkd.in/gRceadGk
 
-2. Navigate to the project folder  
-cd pomodoro-timer
-
-3. Open index.html in your browser  
-
----
-
-## 📸 Screenshots
-
-(Add screenshots here)
-
----
 
 ## 🎯 Future Improvements
 
